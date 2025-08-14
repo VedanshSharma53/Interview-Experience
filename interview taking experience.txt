@@ -1,0 +1,48 @@
+Interview Taking Experience – 24/07/2025
+Key Learnings
+
+Quick assessment of candidate level
+
+It takes very little time for an interviewer to gauge the candidate’s skill level.
+
+This judgment is largely based on the accuracy and depth of their answers.
+
+Importance of factually correct answers
+
+Example: I asked a candidate to explain the directory structure (configs, controllers, exceptions, models, services, etc.), and he could not answer correctly—just gave vague, bluffing responses.
+
+Authenticity in responses immediately reflects true knowledge.
+
+Professional demeanor
+
+Avoid unnecessary attitude or bragging.
+
+Achievements (like winnings or hackathons) should be mentioned briefly in the introduction or when specifically asked.
+
+Showing interest matters
+
+A pleasant and engaged facial expression throughout the interview leaves a positive impression.
+
+One candidate, despite limited knowledge, appeared genuinely interested and eager to learn—she was ultimately hired.
+
+Preparation for common HR questions
+
+Questions like “Why should we hire you?” and “Why this company?” are critical and often trip up candidates.
+
+Being ready with clear, concise, and genuine answers is essential.
+
+Handling technical/problem-solving questions
+
+Always ask for a moment to think before answering.
+
+Restate the question to confirm understanding and let the interview panel know you grasp it.
+
+Think aloud—explain your approach even if you haven’t solved it yet.
+
+If stuck, present your best approach; interviewers may guide you further.
+
+Body language awareness
+
+Avoid staring at board members when they are discussing among themselves.
+
+Maintain an interested, attentive posture with a bright expression and alert eyes.
